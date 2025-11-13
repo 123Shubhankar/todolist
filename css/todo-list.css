@@ -1,0 +1,37 @@
+body{
+  font-family:Arial;
+}
+.todo-grid,
+.todo-grid-input{
+  display:grid;
+  grid-template-columns:200px 150px 100px;
+  column-gap:10px;
+  row-gap:10px;
+  /*we can see the row gap is not between input element and the value because these are two separate grids;*/
+  align-items:center;/*To make sure the text and the button align properly.But we see that in input element add button do not stretch to.Since.align-items:stretch; is by default and we have change it to center the add button do not stretch. */
+}
+.input-name,
+.input-duedate{
+  font-size:15px;
+  padding:6px;
+}
+.todo-grid-input{
+  margin-bottom:10px;
+  align-items:stretch;
+}
+.add-button-element{
+  background-color:green;
+  color:white;
+  font-size:15px;
+  border:none;
+  cursor:pointer;
+}
+
+.todo-delete-button{
+  background-color:darkred;
+  color:white;
+  padding-top:6px;
+  padding-bottom:6px;
+  border:none;
+  cursor:pointer;
+}
